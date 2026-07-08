@@ -1,0 +1,51 @@
+# 构建产物
+build/
+bin/
+*.user
+*.user.*
+CMakeUserPresets.json
+
+# Qt 临时
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qmlc
+*.jsc
+
+# VS / VSCode / CLion
+.vs/
+.vscode/
+.idea/
+*.suo
+*.sdf
+*.opensdf
+*.cachefile
+*.VC.db
+*.ipch
+
+# 运行时数据
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# 运行时 / 构建日志
+*.log
+*.log.*
+
+# 本地 Claude Code 状态（用户私有，不进仓库）
+.claude/
+.claude.json
+CLAUDE.md
+
+# 本地工具下载目录（Qt 安装包、sqlite-tools 等一次性产物）
+downloads/
+
+# 冗余 sqlite 源（CMake 只用 third_party/sqlite3/）
+third_party/sqlite-amalgamation-3530300/
+third_party/sqlite-amalgamation-3530300.zip
+
+# 系统
+.DS_Store
+Thumbs.db
